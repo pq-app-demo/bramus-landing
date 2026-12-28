@@ -1,0 +1,713 @@
+/* Bramus landing page. Colors, fonts and buttons come from bramus.css.
+   Base styles are the 390px phone design; the 1024px query holds the 1440px desktop design.
+   --u is one design pixel: it shrinks with the screen so large type and spacing scale down. */
+
+:root {
+  --u: min(1px, 100vw / 390);
+  --gutter: 24px;
+}
+
+/* Shared */
+
+.bramus h1,
+.bramus h2,
+.bramus h3,
+.bramus p,
+.bramus ul {
+  margin: 0;
+}
+
+.bramus h1,
+.bramus h2,
+.bramus h3 {
+  font-family: var(--bramus-serif);
+  font-weight: 300;
+}
+
+.bramus ul {
+  padding: 0;
+  list-style: none;
+}
+
+.bramus img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+.bramus p {
+  color: var(--bramus-graphite);
+}
+
+/* The design's filled button is 114px wide; its 1px border is part of the padding. */
+.b-button:not(.second) {
+  padding-inline: 21px;
+}
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+.desktop-only {
+  display: none;
+}
+
+/* Header */
+
+.site-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 16px var(--gutter);
+}
+
+.header-actions {
+  display: flex;
+  align-items: center;
+  gap: 32px;
+}
+
+.site-nav {
+  display: none;
+}
+
+/* Hero */
+
+.hero {
+  display: flex;
+  flex-direction: column;
+  gap: 48px;
+  padding: 40px var(--gutter) 0;
+}
+
+.hero h1 {
+  font-size: calc(56 * var(--u));
+  line-height: calc(58 * var(--u));
+  letter-spacing: -.042em;
+}
+
+.hero .lead,
+.contact .lead {
+  max-width: 540px;
+  font: var(--bramus-lead);
+}
+
+.hero-pitch {
+  padding-top: 32px;
+}
+
+.hero-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  padding-top: 32px;
+}
+
+.keys-frame {
+  padding: 24px 16px 0;
+  border-radius: 4px 4px 0 0;
+  background: var(--bramus-mist);
+}
+
+.keys-card {
+  border: 1px solid var(--bramus-line);
+  border-bottom: 0;
+  border-radius: 4px 4px 0 0;
+  background: var(--bramus-white);
+}
+
+.keys-title {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  padding: 16px 10px 16px 12px;
+}
+
+.keys-title h2 {
+  font: var(--bramus-h4);
+  font-size: 28px;
+  line-height: 34px;
+  letter-spacing: -.025em;
+}
+
+.keys-table {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0;
+}
+
+.keys-table th {
+  padding: 0;
+}
+
+.keys-table td {
+  padding: 14px 10px 14px 0;
+  border-top: 1px solid var(--bramus-line);
+}
+
+.keys-table td:first-child {
+  padding-left: 12px;
+}
+
+.keys-table th:last-child {
+  width: 128px;
+}
+
+.keys-table .key-address {
+  display: none;
+}
+
+.key-role {
+  display: flex;
+  flex-direction: column;
+}
+
+.key-role strong {
+  font: var(--bramus-label);
+}
+
+.key-role span {
+  color: var(--bramus-graphite);
+  font: var(--bramus-small);
+}
+
+.keys-table .b-state {
+  display: flex;
+  font-size: 15px;
+  white-space: nowrap;
+}
+
+/* Why it matters */
+
+.why {
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+  padding: 72px var(--gutter);
+}
+
+.why-figure img {
+  width: 100%;
+}
+
+.why-legend {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  padding-top: 16px;
+}
+
+.why-legend .b-state::before {
+  border-radius: 50%;
+}
+
+.why-text,
+.why-details {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.why h2 {
+  font-size: calc(44 * var(--u));
+  line-height: calc(46 * var(--u));
+  letter-spacing: -.035em;
+}
+
+/* What we do */
+
+.service {
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+  padding: 32px var(--gutter) 48px;
+  background: var(--bramus-mist);
+}
+
+.service h2 {
+  font-size: 104px;
+  line-height: 104px;
+  letter-spacing: -.05em;
+}
+
+.service h3 {
+  font-size: 28px;
+  font-weight: 400;
+  line-height: 34px;
+  letter-spacing: -.025em;
+}
+
+.service-text {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  max-width: 540px;
+}
+
+.service.pine {
+  background: var(--bramus-pine);
+}
+
+.service.pine :is(h2, h3, p) {
+  color: var(--bramus-white);
+}
+
+/* Who it's for */
+
+.audiences {
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+  padding: 72px var(--gutter);
+}
+
+.audiences h2 {
+  color: var(--bramus-pine);
+  font-size: 28px;
+  font-weight: 400;
+  line-height: 34px;
+  letter-spacing: -.025em;
+}
+
+.audience-list {
+  border-bottom: 1px solid var(--bramus-ink);
+}
+
+.audience {
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+  padding: 24px 0 32px;
+  border-top: 1px solid var(--bramus-ink);
+}
+
+.audience picture img {
+  width: 100%;
+}
+
+.audience h3 {
+  font-size: calc(44 * var(--u));
+  line-height: calc(46 * var(--u));
+  letter-spacing: -.035em;
+}
+
+.audience p {
+  max-width: 282px;
+  padding-top: 8px;
+}
+
+.audience.defi p {
+  max-width: 240px;
+}
+
+.audience.wallets {
+  gap: 24px;
+}
+
+.audience.wallets h3 {
+  font-size: 28px;
+  font-weight: 400;
+  line-height: 34px;
+  letter-spacing: -.025em;
+}
+
+.audience.wallets p {
+  padding-top: 4px;
+}
+
+.audience.wallets img {
+  width: 154px;
+}
+
+/* Company */
+
+.company {
+  display: grid;
+  gap: 16px;
+  padding: 0 var(--gutter) 72px;
+}
+
+.company-main {
+  display: flex;
+  flex-direction: column;
+  gap: 48px;
+  padding: 24px;
+  border-radius: var(--bramus-radius);
+  background: var(--bramus-mist);
+}
+
+.company-main h2 {
+  font-size: calc(36 * var(--u));
+  line-height: calc(40 * var(--u));
+  letter-spacing: -.03em;
+}
+
+.company-main img {
+  align-self: flex-end;
+  width: 180px;
+}
+
+.company .company-promise {
+  padding: 64px 24px 24px;
+  border-radius: var(--bramus-radius);
+  background: var(--bramus-pine);
+  color: var(--bramus-white);
+}
+
+.company-promise,
+.company-team li {
+  font: 400 28px/34px var(--bramus-serif);
+  letter-spacing: -.025em;
+}
+
+.company-team {
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+  padding: 24px;
+  border: 1px solid var(--bramus-line);
+  border-radius: var(--bramus-radius);
+}
+
+.company-team ul {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+/* Contact */
+
+.contact {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  padding: 0 var(--gutter) 72px;
+}
+
+.contact h2 {
+  font-size: calc(48 * var(--u));
+  line-height: calc(48 * var(--u));
+  letter-spacing: -.04em;
+}
+
+.contact-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 24px;
+  padding-top: 24px;
+}
+
+.contact-email,
+.site-nav a {
+  color: var(--bramus-ink);
+  font: var(--bramus-label);
+  text-decoration: none;
+}
+
+.contact-email:hover,
+.site-nav a:hover {
+  text-decoration: underline;
+  text-underline-offset: 5px;
+}
+
+/* Footer */
+
+.site-footer {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 16px;
+  padding: 32px var(--gutter);
+  border-top: 1px solid var(--bramus-line);
+  color: var(--bramus-graphite);
+  font: var(--bramus-small);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  html {
+    scroll-behavior: smooth;
+  }
+}
+
+/* Desktop */
+
+@media (min-width: 1024px) {
+  :root {
+    --u: min(1px, 100vw / 1440);
+    /* Content stops at 1312px and stays centered on wider screens. */
+    --gutter: max(64 * var(--u), (100% - 1312px) / 2);
+  }
+
+  .stacked-only {
+    display: none;
+  }
+
+  .desktop-only {
+    display: inline;
+  }
+
+  .bramus .lead {
+    font-size: max(17px, 21 * var(--u));
+    line-height: max(27px, 32 * var(--u));
+  }
+
+  .site-header {
+    padding-block: 20px;
+  }
+
+  .site-nav {
+    display: flex;
+    gap: 32px;
+  }
+
+  .hero {
+    gap: calc(106 * var(--u));
+  }
+
+  .hero-intro,
+  .why-text,
+  .contact {
+    display: flex;
+    flex-direction: row;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 24px;
+  }
+
+  .hero h1,
+  .why h2,
+  .contact h2,
+  .audience h3 {
+    font-size: calc(84 * var(--u));
+    line-height: calc(84 * var(--u));
+    letter-spacing: -.04em;
+  }
+
+  .hero-pitch {
+    flex: 0 0 calc(540 * var(--u));
+    padding-top: 0;
+  }
+
+  .hero-buttons {
+    padding-top: 24px;
+  }
+
+  .keys-frame {
+    height: 500px;
+    padding: 64px calc(96 * var(--u)) 0;
+    overflow: hidden;
+  }
+
+  .keys-card {
+    height: 440px;
+  }
+
+  .keys-title {
+    align-items: baseline;
+    justify-content: flex-start;
+    gap: 16px;
+    padding: 24px 32px;
+  }
+
+  .keys-title h2 {
+    font-size: 36px;
+    font-weight: 300;
+    line-height: 40px;
+    letter-spacing: -.03em;
+  }
+
+  .keys-table {
+    table-layout: fixed;
+  }
+
+  .keys-table td {
+    height: 82px;
+    padding: 0;
+  }
+
+  .keys-table td:first-child {
+    padding-left: 32px;
+  }
+
+  .keys-table th:first-child {
+    width: 53%;
+  }
+
+  .keys-table th:last-child {
+    width: 22%;
+  }
+
+  .keys-table .key-address {
+    display: table-cell;
+  }
+
+  .key-role {
+    flex-direction: row;
+  }
+
+  .key-role strong {
+    flex: 0 0 46.4%;
+  }
+
+  .key-role span,
+  .keys-table .b-state {
+    font-size: 16px;
+  }
+
+  .why {
+    gap: calc(64 * var(--u));
+    padding-block: calc(112 * var(--u));
+  }
+
+  .why-details {
+    flex: 0 0 calc(424 * var(--u));
+    gap: 16px;
+    padding-bottom: 8px;
+  }
+
+  .services {
+    display: grid;
+    grid-template-columns: 1fr calc(480 * var(--u)) 1fr;
+  }
+
+  .service {
+    justify-content: space-between;
+    min-height: calc(888 * var(--u));
+    padding: calc(56 * var(--u)) calc(48 * var(--u)) calc(64 * var(--u));
+  }
+
+  /* Keeps the first panel's text on the page margin when the panels run wider than 1440px. */
+  .service:first-child {
+    padding-left: max(64 * var(--u), 100% - 416px);
+  }
+
+  .service h2 {
+    font-size: calc(152 * var(--u));
+    line-height: calc(152 * var(--u));
+  }
+
+  .service img {
+    width: calc(368 * var(--u));
+  }
+
+  .service h3 {
+    font-size: calc(36 * var(--u));
+    font-weight: 300;
+    line-height: calc(40 * var(--u));
+    letter-spacing: -.03em;
+  }
+
+  .service-text {
+    gap: 20px;
+    max-width: 384px;
+    min-height: 156px;
+  }
+
+  .audiences {
+    gap: 40px;
+    padding-block: calc(112 * var(--u));
+  }
+
+  .audience {
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    min-height: calc(328 * var(--u));
+    padding: 0;
+  }
+
+  .audience picture {
+    flex: 0 0 calc(760 * var(--u));
+  }
+
+  .audience p,
+  .audience.defi p {
+    max-width: 350px;
+    padding-top: calc(20 * var(--u));
+  }
+
+  .audience.wallets {
+    min-height: calc(200 * var(--u));
+  }
+
+  .audience.wallets h3 {
+    font-size: calc(48 * var(--u));
+    font-weight: 300;
+    line-height: calc(52 * var(--u));
+    letter-spacing: -.035em;
+  }
+
+  .audience.wallets p {
+    max-width: 480px;
+    padding-top: 8px;
+  }
+
+  .audience.wallets img {
+    width: calc(212 * var(--u));
+  }
+
+  .company {
+    grid-template-columns: 760fr 528fr;
+    grid-template-rows: repeat(2, calc(300 * var(--u)));
+    gap: calc(24 * var(--u));
+    padding-bottom: calc(112 * var(--u));
+  }
+
+  .company-main {
+    grid-row: span 2;
+    justify-content: space-between;
+    padding: calc(40 * var(--u));
+  }
+
+  .company-main h2 {
+    font-size: calc(64 * var(--u));
+    line-height: calc(66 * var(--u));
+    letter-spacing: -.035em;
+  }
+
+  .company-main img {
+    width: calc(280 * var(--u));
+  }
+
+  .company .company-promise {
+    display: flex;
+    align-items: flex-end;
+    padding: calc(40 * var(--u)) calc(108 * var(--u)) calc(40 * var(--u)) calc(40 * var(--u));
+  }
+
+  .company-promise,
+  .company-team li {
+    font-size: calc(36 * var(--u));
+    font-weight: 300;
+    line-height: calc(40 * var(--u));
+    letter-spacing: -.03em;
+  }
+
+  .company-team {
+    justify-content: space-between;
+    padding: calc(40 * var(--u));
+  }
+
+  .contact {
+    padding-bottom: calc(112 * var(--u));
+  }
+
+  .contact-details {
+    flex: 0 0 calc(424 * var(--u));
+    padding-bottom: 8px;
+  }
+
+  .site-footer {
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+  }
+}

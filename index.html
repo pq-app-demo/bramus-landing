@@ -1,0 +1,230 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>Bramus: Post-quantum security for Web3</title>
+  <meta name="description" content="We help teams find the wallet and contract keys most at risk from quantum computers, and move them to post-quantum protection.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Bramus: Post-quantum security for Web3">
+  <meta property="og:description" content="We help teams find the wallet and contract keys most at risk from quantum computers, and move them to post-quantum protection.">
+  <!-- Link previews need a full https:// address here once the domain is known. -->
+  <meta property="og:image" content="assets/link-preview-white-1200x630.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="assets/favicon.ico" sizes="32x32">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="assets/app-icon-white-180.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="css/bramus.css">
+  <link rel="stylesheet" href="css/landing.css">
+</head>
+<body class="bramus">
+  <header class="site-header">
+    <img src="assets/bramus-logo-small-color.svg" width="148" height="28" alt="Bramus">
+
+    <div class="header-actions">
+      <nav class="site-nav" aria-label="Main">
+        <a href="#why-it-matters">Why it matters</a>
+        <a href="#what-we-do">What we do</a>
+        <a href="#who-its-for">Who it’s for</a>
+      </nav>
+      <button class="b-button second small" type="button">Talk to us</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-intro">
+        <h1>Post-quantum<br>security <br class="stacked-only">for Web3</h1>
+
+        <div class="hero-pitch">
+          <p class="lead">We help teams find the wallet and contract keys most at risk from quantum computers, and move them to post-quantum protection.</p>
+          <div class="hero-buttons">
+            <button class="b-button" type="button">Talk to us</button>
+            <a class="b-button second stacked-only" href="#what-we-do">See what we do</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="keys-frame">
+        <div class="keys-card">
+          <div class="keys-title">
+            <h2 id="keys-heading">Contract keys</h2>
+            <span class="b-address">0xA1b2…C39F</span>
+          </div>
+
+          <table class="keys-table" aria-labelledby="keys-heading">
+            <thead>
+              <tr>
+                <th scope="col"><span class="visually-hidden">Key</span></th>
+                <th class="key-address" scope="col"><span class="visually-hidden">Address</span></th>
+                <th scope="col"><span class="visually-hidden">Status</span></th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><div class="key-role"><strong>Upgrade admin</strong> <span>Can change the code</span></div></td>
+                <td class="key-address b-address">0x3Ea8…d271</td>
+                <td><span class="b-state exposed">Exposed</span></td>
+              </tr>
+              <tr>
+                <td><div class="key-role"><strong>Treasury, 3 of 5</strong> <span>Can move funds</span></div></td>
+                <td class="key-address b-address">0xE5f6…9012</td>
+                <td><span class="b-state exposed">Exposed</span></td>
+              </tr>
+              <tr>
+                <td><div class="key-role"><strong>Minter</strong> <span>Can create tokens</span></div></td>
+                <td class="key-address b-address">0x92Fb…6B10</td>
+                <td><span class="b-state new">Post-quantum</span></td>
+              </tr>
+              <tr>
+                <td><div class="key-role"><strong>Pauser</strong> <span>Can stop transfers</span></div></td>
+                <td class="key-address b-address">0x7c1D…04eA</td>
+                <td><span class="b-state new">Post-quantum</span></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section class="why" id="why-it-matters">
+      <div class="why-figure">
+        <picture>
+          <source media="(max-width: 767px)" srcset="assets/dot-art/why-field-mobile.svg" width="342" height="240">
+          <img src="assets/dot-art/why-field.svg" width="1312" height="416" alt="A field of dots. Scattered exposed keys on the left give way to post-quantum keys on the right.">
+        </picture>
+        <div class="why-legend">
+          <span class="b-state exposed">Exposed key</span>
+          <span class="b-state new">Post-quantum key</span>
+        </div>
+      </div>
+
+      <div class="why-text">
+        <h2>Today’s keys<br>weren’t built for<br>quantum computers</h2>
+        <div class="why-details">
+          <p>Wallets and smart contracts rely on signatures that a powerful enough quantum computer could break.</p>
+          <p>Institutions that planned to be ready by 2030 are now aiming for 2027. Teams need a practical way to prepare.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="services" id="what-we-do" aria-label="What we do">
+      <article class="service">
+        <h2>Find</h2>
+        <img src="assets/dot-art/do-find.svg" width="368" height="320" alt="" loading="lazy">
+        <div class="service-text">
+          <h3>Quantum Scan</h3>
+          <p class="lead">Finds exposed keys in contracts and wallets, and shows which to fix first.</p>
+        </div>
+      </article>
+
+      <article class="service pine">
+        <h2>Move</h2>
+        <img src="assets/dot-art/do-move.svg" width="368" height="320" alt="" loading="lazy">
+        <div class="service-text">
+          <h3>Post-Quantum Protect</h3>
+          <p class="lead">Moves the keys that control a contract to post-quantum protection, while the contract keeps its address.</p>
+        </div>
+      </article>
+
+      <article class="service">
+        <h2>Plan</h2>
+        <img src="assets/dot-art/do-plan.svg" width="368" height="320" alt="" loading="lazy">
+        <div class="service-text">
+          <h3>Quantum Readiness</h3>
+          <p class="lead">Security assessments and migration plans for protocols, exchanges, custodians and financial institutions.</p>
+        </div>
+      </article>
+    </section>
+
+    <section class="audiences" id="who-its-for">
+      <h2>For teams whose keys protect other people’s assets</h2>
+
+      <ul class="audience-list">
+        <li class="audience">
+          <div>
+            <h3>Token issuers</h3>
+            <p class="lead">Keys that can mint, pause or upgrade a token.</p>
+          </div>
+          <picture>
+            <source media="(max-width: 767px)" srcset="assets/dot-art/who-tokens-mobile.svg" width="342" height="104">
+            <img src="assets/dot-art/who-tokens.svg" width="760" height="232" alt="" loading="lazy">
+          </picture>
+        </li>
+        <li class="audience">
+          <div>
+            <h3>Bridges</h3>
+            <p class="lead">Keys that release funds from one chain to another.</p>
+          </div>
+          <picture>
+            <source media="(max-width: 767px)" srcset="assets/dot-art/who-bridges-mobile.svg" width="342" height="104">
+            <img src="assets/dot-art/who-bridges.svg" width="760" height="232" alt="" loading="lazy">
+          </picture>
+        </li>
+        <li class="audience defi">
+          <div>
+            <h3>DeFi teams</h3>
+            <p class="lead">Admin keys and multisigs that run a protocol.</p>
+          </div>
+          <picture>
+            <source media="(max-width: 767px)" srcset="assets/dot-art/who-defi-mobile.svg" width="342" height="104">
+            <img src="assets/dot-art/who-defi.svg" width="760" height="232" alt="" loading="lazy">
+          </picture>
+        </li>
+        <li class="audience">
+          <div>
+            <h3>Digital asset<br>institutions</h3>
+            <p class="lead">Custody and signing systems that need a plan.</p>
+          </div>
+          <picture>
+            <source media="(max-width: 767px)" srcset="assets/dot-art/who-institutions-mobile.svg" width="342" height="104">
+            <img src="assets/dot-art/who-institutions.svg" width="760" height="232" alt="" loading="lazy">
+          </picture>
+        </li>
+        <li class="audience wallets">
+          <div>
+            <h3>Then, everyday wallet users</h3>
+            <p class="lead">We start with teams. Personal wallets follow.</p>
+          </div>
+          <img src="assets/dot-art/who-wallets.svg" width="212" height="132" alt="" loading="lazy">
+        </li>
+      </ul>
+    </section>
+
+    <section class="company">
+      <div class="company-main">
+        <h2>A security company<br>for the blockchains<br>people already use</h2>
+        <img src="assets/bramus-symbol-large-color.svg" width="280" height="280" alt="" loading="lazy">
+      </div>
+      <p class="company-promise">We bring post-quantum protection to the chains you’re on today, so you don’t have to switch.</p>
+      <div class="company-team">
+        <p>Our team combines experience in:</p>
+        <ul>
+          <li>Post-quantum cryptography</li>
+          <li>Enterprise blockchain</li>
+          <li>Product building</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="contact">
+      <h2>Which of your keys <br class="desktop-only">are exposed?</h2>
+      <div class="contact-details">
+        <p class="lead">Tell us what you run, and we’ll help you work out where to start.</p>
+        <div class="contact-actions">
+          <button class="b-button" type="button">Talk to us</button>
+          <a class="contact-email" href="mailto:hello@bramus.com">hello@bramus.com</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <img src="assets/bramus-logo-small-color.svg" width="148" height="28" alt="Bramus">
+    <span>© 2026 Bramus</span>
+  </footer>
+</body>
+</html>
